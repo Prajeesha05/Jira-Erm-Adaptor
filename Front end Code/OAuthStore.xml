@@ -1,0 +1,11 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://eclipse.org/lyo/server/oauth#">
+  <j.0:Consumer>
+    <j.0:consumerName>localhost:9443/jts</j.0:consumerName>
+    <j.0:consumerKey>2bb36fad-2c00-42e7-b7db-8a0e87cefd0e</j.0:consumerKey>
+    <j.0:consumerSecret>TUdFTg==</j.0:consumerSecret>
+    <j.0:provisional>true</j.0:provisional>
+    <j.0:trusted>true</j.0:trusted>
+  </j.0:Consumer>
+</rdf:RDF>

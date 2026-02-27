@@ -1,0 +1,1780 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:ldp="http://www.w3.org/ns/ldp#" xmlns:oslc="http://open-services.net/ns/core#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:trs="http://open-services.net/ns/core/trs#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#">
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/rm/trs">
+        <trs:changeLog rdf:nodeID="A0"/>
+        <trs:base rdf:resource="https://mgtechlpt440:8443/oslc/services/rm/trs/base"/>
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#TrackedResourceSet"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A0">
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1770118574058_0"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1770117239169_1"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1770116539000_2"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1770116039451_3"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1770115778709_4"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1770115767644_5"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1770114091251_6"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1770098184822_7"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1770096765372_8"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1#1770096619058_9"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1770023691869_10"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769074666039_11"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769074520138_12"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1769074000893_13"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769073898964_14"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769073896508_15"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769073888091_16"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769073312304_17"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769073090523_18"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769073052728_19"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769067917126_20"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769067888734_21"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769067501710_22"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769067476010_23"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769067437083_24"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769067347089_25"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1#1769067272524_26"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769064807902_27"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769061554190_28"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769061551183_29"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769060664562_30"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769060662138_31"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769060492840_32"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769060371495_33"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769060369299_34"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769059820150_35"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769059020065_36"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769058962965_37"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769058931323_38"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769058915932_39"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769058900909_40"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769058843960_41"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1#1769058769502_42"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769058667382_43"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769058665120_44"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1#1769058631404_45"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769058320822_46"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769058318414_47"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769057901439_48"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769057899197_49"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769057560019_50"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769057557838_51"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769057403957_52"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769057345170_53"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769057323943_54"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769057304278_55"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769057219847_56"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769057056253_57"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769057035445_58"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769056543891_59"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769056541212_60"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769056259332_61"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769056257081_62"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768977726482_63"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768972318194_64"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768972246120_65"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768972169506_66"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768970679425_67"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768970652532_68"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768970615812_69"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768970536138_70"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768970511551_71"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768970092657_72"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768969935535_73"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768969888792_74"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768969784698_75"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768969749531_76"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768969672101_77"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768969670211_78"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768969343078_79"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1768814031408_80"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1768813990369_81"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1768806848544_82"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-3#1768564599640_83"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768286199587_84"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768284981509_85"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768284887084_86"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768284858805_87"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768284783663_88"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768284444903_89"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768281095325_90"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768281089062_91"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768281080419_92"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768281068490_93"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768280596969_94"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768280594652_95"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768280558017_96"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279936861_97"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279914112_98"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279601128_99"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279599209_100"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279593783_101"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279578793_102"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279505340_103"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279502994_104"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279495436_105"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279483616_106"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279413234_107"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279411290_108"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279371629_109"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279339820_110"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279308705_111"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279291705_112"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279255853_113"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279213591_114"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768278872354_115"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768278868240_116"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768278647710_117"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768278626042_118"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768278620816_119"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768278290934_120"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768278267456_121"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768277877238_122"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768277865536_123"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1770118574058_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1770117239169_1">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1770116539000_2">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1770116039451_3">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1770115778709_4">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1770115767644_5">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1770114091251_6">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1770098184822_7">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1770096765372_8">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1#1770096619058_9">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1770023691869_10">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769074666039_11">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769074520138_12">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1769074000893_13">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769073898964_14">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769073896508_15">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769073888091_16">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769073312304_17">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">17</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769073090523_18">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">18</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769073052728_19">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">19</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769067917126_20">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769067888734_21">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">21</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769067501710_22">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">22</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769067476010_23">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">23</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769067437083_24">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">24</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769067347089_25">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">25</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1#1769067272524_26">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">26</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769064807902_27">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">27</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769061554190_28">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">28</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769061551183_29">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">29</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769060664562_30">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769060662138_31">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">31</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769060492840_32">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">32</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769060371495_33">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">33</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769060369299_34">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">34</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769059820150_35">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">35</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769059020065_36">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">36</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769058962965_37">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">37</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769058931323_38">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">38</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769058915932_39">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">39</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769058900909_40">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">40</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769058843960_41">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">41</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1#1769058769502_42">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">42</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769058667382_43">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">43</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769058665120_44">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">44</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1#1769058631404_45">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">45</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769058320822_46">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">46</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769058318414_47">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">47</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769057901439_48">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">48</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769057899197_49">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">49</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769057560019_50">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1769057557838_51">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">51</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769057403957_52">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">52</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769057345170_53">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">53</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769057323943_54">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">54</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769057304278_55">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">55</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769057219847_56">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">56</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769057056253_57">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">57</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769057035445_58">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">58</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769056543891_59">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">59</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769056541212_60">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">60</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769056259332_61">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">61</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1769056257081_62">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">62</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768977726482_63">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">63</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768972318194_64">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">64</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768972246120_65">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">65</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768972169506_66">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">66</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768970679425_67">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">67</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768970652532_68">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">68</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768970615812_69">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">69</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768970536138_70">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">70</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768970511551_71">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">71</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768970092657_72">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">72</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768969935535_73">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">73</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768969888792_74">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">74</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768969784698_75">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">75</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768969749531_76">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">76</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768969672101_77">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">77</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768969670211_78">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">78</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8#1768969343078_79">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">79</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1768814031408_80">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">80</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1768813990369_81">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">81</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1768806848544_82">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">82</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-3#1768564599640_83">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-3"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">83</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768286199587_84">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">84</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768284981509_85">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">85</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768284887084_86">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">86</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768284858805_87">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">87</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768284783663_88">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">88</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768284444903_89">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">89</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768281095325_90">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">90</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768281089062_91">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">91</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768281080419_92">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">92</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768281068490_93">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">93</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768280596969_94">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">94</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768280594652_95">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">95</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768280558017_96">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">96</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279936861_97">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">97</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279914112_98">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">98</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279601128_99">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">99</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279599209_100">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">100</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279593783_101">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">101</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279578793_102">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">102</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279505340_103">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">103</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279502994_104">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">104</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279495436_105">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">105</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279483616_106">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">106</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279413234_107">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">107</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279411290_108">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">108</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279371629_109">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">109</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279339820_110">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">110</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279308705_111">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">111</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279291705_112">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">112</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279255853_113">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">113</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768279213591_114">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">114</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768278872354_115">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">115</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768278868240_116">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">116</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768278647710_117">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">117</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768278626042_118">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">118</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768278620816_119">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">119</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768278290934_120">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">120</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768278267456_121">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">121</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768277877238_122">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">122</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9#1768277865536_123">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10001/resources/SAM-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">123</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-5#1770463154641_0"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-6#1770463115127_1"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-5#1770462991867_2"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-6#1770462913321_3"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-5#1770463154641_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">281</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-6#1770463115127_1">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">282</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-5#1770462991867_2">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">283</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-6#1770462913321_3">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">284</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1770701339096_0"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1770701281232_1"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1#1770700894294_2"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1#1770699902429_3"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1770640258420_4"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9#1770701339096_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">445</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1770701281232_1">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">446</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1#1770700894294_2">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">447</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1#1770699902429_3">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">448</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4#1770640258420_4">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">449</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1#1770724679178_0"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1#1770724678866_1"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1#1770724679178_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">651</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1#1770724678866_1">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">652</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-5#1770724799754_0"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-5#1770724768965_1"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-5#1770724744590_2"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-5#1770724799754_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">654</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-5#1770724768965_1">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">655</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-5#1770724744590_2">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">656</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-5#1770724847334_0"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-5#1770724827674_1"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-5#1770724847334_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">657</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-5#1770724827674_1">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">658</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770799672417_0"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770793909821_1"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770792372919_2"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770791568277_3"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770791523459_4"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770791500516_5"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770790642608_6"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770790581308_7"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770799672417_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">731</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770793909821_1">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">732</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770792372919_2">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">733</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770791568277_3">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">734</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770791523459_4">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">735</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770791500516_5">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">736</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770790642608_6">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">737</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770790581308_7">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">738</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770800317775_0"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770800317775_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">744</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770811269344_0"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770811238550_1"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770811171089_2"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770811053000_3"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770811033306_4"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770811015921_5"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770810943302_6"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770810912438_7"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770810894045_8"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770810871764_9"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770810850812_10"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770810803494_11"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770810653693_12"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770810631561_13"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770810584704_14"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770810547760_15"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770810531050_16"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770810453822_17"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770810382542_18"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770810364140_19"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770810349965_20"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770810320569_21"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770810308478_22"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9#1770810294050_23"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770810281002_24"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770810244355_25"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770810026680_26"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770810025117_27"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770809975975_28"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770809938823_29"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770809865743_30"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770809828810_31"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770809526154_32"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770809488829_33"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770809439851_34"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770809006769_35"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770808698024_36"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770808642702_37"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770808616453_38"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770808535868_39"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-10#1770808505500_40"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770808466786_41"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770808434143_42"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770808411712_43"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770808315333_44"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9#1770808282415_45"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770808256304_46"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770808234803_47"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770808218437_48"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770808184845_49"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770808161470_50"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770808111624_51"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1770808079757_52"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-10#1770808056175_53"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770807953314_54"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770807929281_55"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770807892238_56"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9#1770807817040_57"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770807798617_58"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770807716727_59"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770807704332_60"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770807687738_61"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770807669674_62"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770807652050_63"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1770807635898_64"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-10#1770807623093_65"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770807592511_66"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770807578551_67"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770807564842_68"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770807551805_69"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770807520815_70"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770807497106_71"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770807483591_72"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770807447710_73"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770807429924_74"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770807414379_75"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770807370176_76"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770807251622_77"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770807237633_78"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770807167519_79"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770807147570_80"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770807133454_81"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770807104890_82"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9#1770807091599_83"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770807071653_84"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770807050742_85"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9#1770806967043_86"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770806933551_87"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770806908940_88"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770806892449_89"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770806854371_90"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770806843041_91"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770806817508_92"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770806802976_93"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770806788517_94"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-10#1770806769522_95"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770806755472_96"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770806742502_97"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770806730891_98"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770806712946_99"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770806695620_100"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9#1770806682351_101"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770806669581_102"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770806632397_103"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770806613302_104"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770806594743_105"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9#1770806572542_106"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9#1770806547868_107"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770806425310_108"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770806399717_109"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770806384666_110"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770806360685_111"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770806304393_112"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770806276492_113"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770805327168_114"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770805326273_115"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770805325409_116"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770805324395_117"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770805323418_118"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770805322344_119"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770805321237_120"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770805227535_121"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770805204154_122"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9#1770805180311_123"/>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-10#1770805143513_124"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770811269344_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">753</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770811238550_1">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">754</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770811171089_2">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">755</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770811053000_3">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">756</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770811033306_4">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">757</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770811015921_5">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">758</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770810943302_6">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">759</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770810912438_7">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">760</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770810894045_8">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">761</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770810871764_9">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">762</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770810850812_10">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">763</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770810803494_11">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">764</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770810653693_12">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">765</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770810631561_13">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">766</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770810584704_14">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">767</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770810547760_15">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">768</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770810531050_16">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">769</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770810453822_17">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">770</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770810382542_18">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">771</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770810364140_19">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">772</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770810349965_20">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">773</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770810320569_21">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">774</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770810308478_22">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">775</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9#1770810294050_23">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">776</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770810281002_24">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">777</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770810244355_25">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">778</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770810026680_26">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">779</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770810025117_27">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">780</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770809975975_28">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">781</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770809938823_29">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">782</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770809865743_30">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">783</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770809828810_31">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">784</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770809526154_32">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">785</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770809488829_33">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">786</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770809439851_34">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">787</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770809006769_35">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">788</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770808698024_36">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">789</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770808642702_37">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">790</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770808616453_38">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">791</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770808535868_39">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">792</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-10#1770808505500_40">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-10"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">793</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770808466786_41">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">794</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770808434143_42">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">795</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770808411712_43">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">796</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770808315333_44">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">797</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9#1770808282415_45">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">798</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770808256304_46">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">799</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770808234803_47">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">800</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770808218437_48">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">801</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770808184845_49">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">802</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770808161470_50">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">803</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770808111624_51">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">804</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1770808079757_52">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">805</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-10#1770808056175_53">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-10"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">806</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770807953314_54">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">807</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770807929281_55">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">808</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770807892238_56">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">809</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9#1770807817040_57">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">810</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770807798617_58">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">811</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770807716727_59">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">812</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770807704332_60">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">813</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770807687738_61">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">814</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770807669674_62">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">815</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770807652050_63">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">816</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1770807635898_64">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">817</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-10#1770807623093_65">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-10"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">818</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770807592511_66">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">819</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770807578551_67">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">820</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770807564842_68">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">821</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770807551805_69">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">822</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770807520815_70">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">823</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770807497106_71">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">824</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770807483591_72">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">825</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770807447710_73">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">826</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770807429924_74">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">827</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770807414379_75">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">828</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770807370176_76">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">829</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770807251622_77">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">830</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770807237633_78">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">831</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770807167519_79">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">832</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770807147570_80">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">833</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770807133454_81">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">834</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770807104890_82">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">835</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9#1770807091599_83">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">836</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770807071653_84">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">837</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770807050742_85">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">838</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9#1770806967043_86">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">839</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770806933551_87">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">840</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770806908940_88">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">841</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770806892449_89">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">842</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770806854371_90">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">843</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770806843041_91">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">844</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770806817508_92">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">845</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770806802976_93">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">846</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770806788517_94">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">847</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-10#1770806769522_95">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-10"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">848</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770806755472_96">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">849</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770806742502_97">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">850</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770806730891_98">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">851</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770806712946_99">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">852</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770806695620_100">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">853</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9#1770806682351_101">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">854</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770806669581_102">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">855</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6#1770806632397_103">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-6"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">856</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770806613302_104">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">857</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770806594743_105">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">858</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9#1770806572542_106">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">859</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9#1770806547868_107">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">860</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770806425310_108">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">861</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770806399717_109">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">862</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4#1770806384666_110">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">863</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3#1770806360685_111">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-3"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">864</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770806304393_112">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">865</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770806276492_113">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">866</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770805327168_114">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">867</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770805326273_115">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">868</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770805325409_116">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">869</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770805324395_117">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">870</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770805323418_118">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">871</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770805322344_119">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">872</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2#1770805321237_120">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-2"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">873</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770805227535_121">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">874</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770805204154_122">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">875</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9#1770805180311_123">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-9"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">876</trs:order>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-10#1770805143513_124">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-10"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">877</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770812346912_0"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770812346912_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">884</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770812346912_0"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770812346912_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">885</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770813109515_0"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5#1770813109515_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-5"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">897</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770873313584_0"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770873313584_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">978</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770874215414_0"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8#1770874215414_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-8"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">993</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10001/resources/SAM-4#1770876834992_0"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10001/resources/SAM-4#1770876834992_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10001/resources/SAM-4"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1036</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770897142998_0"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7#1770897142998_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-7"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1363</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772005185591_0"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772005185591_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1705</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772005226585_0"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772005226585_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1706</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772005311188_0"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772005311188_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1707</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772011555654_0"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772011555654_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1744</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772011703083_0"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772011703083_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1746</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772011703083_0"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772011703083_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1747</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772012177022_0"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772012177022_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1754</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772012177022_0"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772012177022_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1755</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772013550955_0"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772013550955_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1777</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772013550955_0"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772013550955_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1778</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772013691837_0"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772013691837_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1779</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772013691837_0"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772013691837_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1780</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772014332836_0"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772014332836_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1790</trs:order>
+        <trs:change rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772014332836_0"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1#1772014332836_0">
+        <rdf:type rdf:resource="http://open-services.net/ns/core/trs#Modification"/>
+        <trs:changed rdf:resource="https://mgtechlpt440:8443/oslc/services/cm/serviceProviders/10066/resources/RIE-1"/>
+        <trs:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1791</trs:order>
+    </rdf:Description>
+</rdf:RDF>

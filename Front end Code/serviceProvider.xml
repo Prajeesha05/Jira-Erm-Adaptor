@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+    xmlns:acc="http://open-services.net/ns/core/acc#"
+    xmlns:calm="http://jazz.net/xmlns/prod/jazz/calm/1.0/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:jp="http://jazz.net/xmlns/prod/jazz/process/1.0/"
+    xmlns:oslc="http://open-services.net/ns/core#"
+    xmlns:oslc_cmx="http://open-services.net/ns/cm-x#"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:j.0="http://jazz.net/xmlns/prod/jazz/process/1.0/">
+    <oslc:ServiceProvider rdf:about="{serviceProviderUrl}">
+        <acc:accessContext rdf:resource="{accList}" />
+        <oslc:prefixDefinition>
+            <oslc:PrefixDefinition>
+                <oslc:prefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string">rdf</oslc:prefix>
+                <oslc:prefixBase rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#" />
+            </oslc:PrefixDefinition>
+        </oslc:prefixDefinition>
+        <oslc:details rdf:resource="{processUrl}" />
+        <oslc:prefixDefinition>
+            <oslc:PrefixDefinition>
+                <oslc:prefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sodius_process</oslc:prefix>
+                <oslc:prefixBase rdf:resource="http://www.sodius.com/ns/process#" />
+            </oslc:PrefixDefinition>
+        </oslc:prefixDefinition>
+        <oslc:prefixDefinition>
+            <oslc:PrefixDefinition>
+                <oslc:prefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string">dcterms</oslc:prefix>
+                <oslc:prefixBase rdf:resource="http://purl.org/dc/terms/" />
+            </oslc:PrefixDefinition>
+        </oslc:prefixDefinition>
+        <oslc:prefixDefinition>
+            <oslc:PrefixDefinition>
+                <oslc:prefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string">jira</oslc:prefix>
+                <oslc:prefixBase rdf:resource="http://atlassian.com/ns/cm#" />
+            </oslc:PrefixDefinition>
+        </oslc:prefixDefinition>
+        <jp:supportLinkDiscoveryViaLinkIndexProvider
+            rdf:datatype="http://www.w3.org/2001/XMLSchema#string">false</jp:supportLinkDiscoveryViaLinkIndexProvider>
+        <oslc:prefixDefinition>
+            <oslc:PrefixDefinition>
+                <oslc:prefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string">acc</oslc:prefix>
+                <oslc:prefixBase rdf:resource="http://open-services.net/ns/core/acc#" />
+            </oslc:PrefixDefinition>
+        </oslc:prefixDefinition>
+        <oslc:prefixDefinition>
+            <oslc:PrefixDefinition>
+                <oslc:prefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string">jp</oslc:prefix>
+                <oslc:prefixBase rdf:resource="http://jazz.net/xmlns/prod/jazz/process/1.0/" />
+            </oslc:PrefixDefinition>
+        </oslc:prefixDefinition>
+        <dcterms:title rdf:parseType="Literal">{ProjectName}(Jira Project)</dcterms:title>
+        <dcterms:publisher>
+            <oslc:Publisher rdf:about="{PublisherUrl}">
+                <dcterms:title rdf:parseType="Literal">OSLC Connect for Jira</dcterms:title>
+                <dcterms:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">
+                    http://sodius.com/application/jira</dcterms:identifier>
+                <oslc:icon rdf:resource="https://localhost:8181/images/16jira.png" />
+            </oslc:Publisher>
+        </dcterms:publisher>
+        <dcterms:description rdf:parseType="Literal"></dcterms:description>
+        <oslc:prefixDefinition>
+            <oslc:PrefixDefinition>
+                <oslc:prefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string">calm</oslc:prefix>
+                <oslc:prefixBase rdf:resource="http://jazz.net/xmlns/prod/jazz/calm/1.0/" />
+            </oslc:PrefixDefinition>
+        </oslc:prefixDefinition>
+        <oslc:prefixDefinition>
+            <oslc:PrefixDefinition>
+                <oslc:prefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string">oslc</oslc:prefix>
+                <oslc:prefixBase rdf:resource="http://open-services.net/ns/core#" />
+            </oslc:PrefixDefinition>
+        </oslc:prefixDefinition>
+        <oslc:prefixDefinition>
+            <oslc:PrefixDefinition>
+                <oslc:prefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string">jira_x</oslc:prefix>
+                <oslc:prefixBase rdf:resource="http://atlassian.com/ns/cm-x#" />
+            </oslc:PrefixDefinition>
+        </oslc:prefixDefinition>
+        <oslc_cmx:whoami rdf:resource="https://localhost:8181/rest/oslc/1.0/cm/whoami" />
+        <dcterms:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">{projectId}</dcterms:identifier>
+        <oslc:prefixDefinition>
+            <oslc:PrefixDefinition>
+                <oslc:prefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string">process</oslc:prefix>
+                <oslc:prefixBase rdf:resource="http://jazz.net/ns/process#" />
+            </oslc:PrefixDefinition>
+        </oslc:prefixDefinition>
+        <oslc:prefixDefinition>
+            <oslc:PrefixDefinition>
+                <oslc:prefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string">oslc_config</oslc:prefix>
+                <oslc:prefixBase rdf:resource="http://open-services.net/ns/config#" />
+            </oslc:PrefixDefinition>
+        </oslc:prefixDefinition>
+        <oslc:prefixDefinition>
+            <oslc:PrefixDefinition>
+                <oslc:prefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string">rtc_cm</oslc:prefix>
+                <oslc:prefixBase rdf:resource="http://jazz.net/xmlns/prod/jazz/rtc/cm/1.0/" />
+            </oslc:PrefixDefinition>
+        </oslc:prefixDefinition>
+        <oslc:prefixDefinition>
+            <oslc:PrefixDefinition>
+                <oslc:prefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string">oslc_cm</oslc:prefix>
+                <oslc:prefixBase rdf:resource="http://open-services.net/ns/cm#" />
+            </oslc:PrefixDefinition>
+        </oslc:prefixDefinition>
+        <jp:supportContributionsToLinkIndexProvider
+            rdf:datatype="http://www.w3.org/2001/XMLSchema#string">true</jp:supportContributionsToLinkIndexProvider>
+        <oslc:service>
+            <oslc:Service>
+                <oslc:selectionDialog>
+                    <oslc:Dialog>
+                        <oslc:hintHeight>500px</oslc:hintHeight>
+                        <oslc:resourceType rdf:resource="http://open-services.net/ns/cm#planItem" />
+                        <oslc:hintWidth>800px</oslc:hintWidth>
+                        <oslc:dialog
+                            rdf:resource="{baseUrl}/services/jira/serviceProviders/{projectId}/resources/items/selector?type=planItem" />
+                        <dcterms:title rdf:parseType="Literal">Selection Page</dcterms:title>
+                        <oslc:label>Selection Page</oslc:label>
+                        <oslc:usage rdf:resource="http://open-services.net/ns/cm#planItem" />
+                    </oslc:Dialog>
+                </oslc:selectionDialog>
+                <oslc:selectionDialog>
+                    <oslc:Dialog>
+                        <oslc:hintHeight>500px</oslc:hintHeight>
+                        <oslc:resourceType rdf:resource="http://open-services.net/ns/cm#task" />
+                        <oslc:hintWidth>800px</oslc:hintWidth>
+                        <oslc:dialog
+                            rdf:resource="{baseUrl}/services/jira/serviceProviders/{projectId}/resources/items/selector?type=task" />
+                        <dcterms:title rdf:parseType="Literal">Selection Page</dcterms:title>
+                        <oslc:label>Selection Page</oslc:label>
+                        <oslc:usage rdf:resource="http://open-services.net/ns/cm#task" />
+                    </oslc:Dialog>
+                </oslc:selectionDialog>
+                <oslc:selectionDialog>
+                    <oslc:Dialog>
+                        <oslc:hintHeight>500px</oslc:hintHeight>
+                        <oslc:resourceType rdf:resource="http://open-services.net/ns/cm#defect" />
+                        <oslc:hintWidth>800px</oslc:hintWidth>
+                        <oslc:dialog
+                            rdf:resource="{baseUrl}/services/jira/serviceProviders/{projectId}/resources/items/selector?type=defect" />
+                        <dcterms:title rdf:parseType="Literal">Selection Page</dcterms:title>
+                        <oslc:label>Selection Page</oslc:label>
+                        <oslc:usage rdf:resource="http://open-services.net/ns/cm#defect" />
+                    </oslc:Dialog>
+                </oslc:selectionDialog>
+                <oslc:selectionDialog>
+                    <oslc:Dialog>
+                        <oslc:hintHeight>500px</oslc:hintHeight>
+                        <oslc:resourceType
+                            rdf:resource="http://open-services.net/ns/cm#ChangeRequest" />
+                        <oslc:hintWidth>800px</oslc:hintWidth>
+                        <oslc:dialog
+                            rdf:resource="{baseUrl}/services/jira/serviceProviders/{projectId}/resources/items/selector?type=ChangeRequest" />
+                        <dcterms:title rdf:parseType="Literal">Selection Page</dcterms:title>
+                        <oslc:label>Selection Page</oslc:label>
+                        <oslc:usage rdf:resource="http://open-services.net/ns/cm#ChangeRequest" />
+                    </oslc:Dialog>
+                </oslc:selectionDialog>
+                <oslc:domain rdf:resource="http://open-services.net/ns/cm#" />
+                <j.0:globalConfigurationAware>compatible</j.0:globalConfigurationAware>
+            </oslc:Service>
+        </oslc:service>
+    </oslc:ServiceProvider>
+</rdf:RDF>

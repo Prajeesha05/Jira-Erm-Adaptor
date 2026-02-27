@@ -1,0 +1,47 @@
+{
+	"link-types": {
+		"implements": {
+			"Affects": "http:\/\/open-services.net\/ns\/rm#affectedBy",
+			"Implements": "http:\/\/open-services.net\/ns\/rm#implementedBy"
+		},
+		"related-to-rm": {
+			"References": "http:\/\/purl.org\/dc\/terms\/references"
+		},
+		"tracks-rm": {
+			"Tracks": "http:\/\/open-services.net\/ns\/rm#trackedBy"
+		},
+		"validates": {
+			"Validates": "http:\/\/open-services.net\/ns\/rm#validatedBy"
+		}
+	},
+	"projectMapping": {
+		"10066": [
+			{
+				"link-type": "related-to-rm",
+				"name": "Integrated Requirements Engineering",
+				"serviceProviderId": "https:\/\/devalm:9443\/rm\/process\/project-areas\/_xcdw4O_VEfCZQIT9XP_gvg",
+				"type": "rm"
+			},
+			{
+				"link-type": "implements",
+				"name": "Integrated Requirements Engineering",
+				"serviceProviderId": "https:\/\/devalm:9443\/rm\/process\/project-areas\/_xcdw4O_VEfCZQIT9XP_gvg",
+				"type": "rm"
+			}
+		],
+		"10001": [
+			{
+				"link-type": "related-to-rm",
+				"name": "Integrated Requirements Engineering",
+				"serviceProviderId": "https:\/\/devalm:9443\/rm\/process\/project-areas\/_xcdw4O_VEfCZQIT9XP_gvg",
+				"type": "rm"
+			},
+			{
+				"link-type": "implements",
+				"name": "Integrated Requirements Engineering",
+				"serviceProviderId": "https:\/\/devalm:9443\/rm\/process\/project-areas\/_xcdw4O_VEfCZQIT9XP_gvg",
+				"type": "rm"
+			}
+		]
+	}
+}

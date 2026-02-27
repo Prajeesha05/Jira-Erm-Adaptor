@@ -1,0 +1,17 @@
+<!DOCTYPE Configure PUBLIC "-//Jetty//Configure//EN" "http://www.eclipse.org/jetty/configure_9_0.dtd">
+<Configure id="Server" class="org.eclipse.jetty.server.Server">
+    <Call name="addConnector">
+        <Arg>
+            <New class="org.eclipse.jetty.server.ServerConnector">
+                <Arg name="server" ref="Server" />
+                <Arg>
+                    <New class="org.eclipse.jetty.util.ssl.SslContextFactory$Server">
+                        <Set name="KeyStorePath"><Property name="jetty.base" default="." />/src/main/resources/ibm-team-ssl.p12</Set>
+                        <Set name="KeyStorePassword">ibm-team</Set>
+                    </New>
+                </Arg>
+                <Set name="Port">8443</Set>
+            </New>
+        </Arg>
+    </Call>
+</Configure>

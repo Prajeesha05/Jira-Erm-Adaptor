@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns="http://java.sun.com/xml/ns/javaee"
+	xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_3_0.xsd"
+	id="WebApp_ID" version="3.0">
+	<display-name>oslc-adapter</display-name>
+	<listener>
+		<description>Listener for ServletContext life-cycle changes</description>
+		<listener-class>com.mgen.oslc.servlets.MgenServletContextListener</listener-class>
+	</listener>
+	<servlet>
+		<servlet-name>JAX-RS Servlet</servlet-name>
+		<servlet-class>org.apache.wink.server.internal.servlet.RestServlet</servlet-class>
+		<init-param>
+			<param-name>javax.ws.rs.Application</param-name>
+			<param-value>com.mgen.oslc.servlets.MgenApplication</param-value>
+		</init-param>
+		<init-param>
+            <param-name>jersey.config.server.provider.classnames</param-name>
+            <param-value>
+                com.mgen.oslc.utils.CustomMessageBodyWriter,
+                org.apache.wink.json4j.JSONObject
+            </param-value>
+        </init-param>
+        <init-param>
+            <param-name>jersey.config.server.provider.packages</param-name>
+            <param-value>com.mgen.oslc.utils</param-value>
+        </init-param>
+		<load-on-startup>1</load-on-startup>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>JAX-RS Servlet</servlet-name>
+		<url-pattern>/services/*</url-pattern>
+	</servlet-mapping>
+	<servlet>
+		<servlet-name>RootServicesService</servlet-name>
+		<servlet-class>com.mgen.oslc.services.RootServicesService</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>RootServicesService</servlet-name>
+		<url-pattern>/rootservices/*</url-pattern>
+	</servlet-mapping>
+	<servlet>
+		<servlet-name>DiscoveryService</servlet-name>
+		<servlet-class>com.mgen.oslc.services.DiscoveryService</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>DiscoveryService</servlet-name>
+		<url-pattern>/src</url-pattern>
+	</servlet-mapping>
+	<servlet>
+		<servlet-name>ApplicationAboutService</servlet-name>
+		<servlet-class>com.mgen.oslc.services.ApplicationAboutService</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>ApplicationAboutService</servlet-name>
+		<url-pattern>/application-about</url-pattern>
+	</servlet-mapping>
+	<filter>
+		<filter-name>CorsFilter</filter-name>
+		<filter-class>com.mgen.iapp.services.CorsFilter</filter-class>
+	</filter>
+	<filter-mapping>
+		<filter-name>CorsFilter</filter-name>
+		<url-pattern>/*</url-pattern>
+	</filter-mapping>
+	<filter>
+		<display-name>CredentialsFilter</display-name>
+		<filter-name>CredentialsFilter</filter-name>
+		<filter-class>com.mgen.oslc.servlets.CredentialsFilter</filter-class>
+	</filter>
+	<filter-mapping>
+		<filter-name>CredentialsFilter</filter-name>
+		<url-pattern>/services/*</url-pattern>
+	</filter-mapping>
+	<servlet>
+		<servlet-name>restSdkAdmin</servlet-name>
+		<servlet-class>org.apache.wink.server.internal.servlet.AdminServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>restSdkAdmin</servlet-name>
+		<url-pattern>/admin</url-pattern>
+	</servlet-mapping>
+</web-app>

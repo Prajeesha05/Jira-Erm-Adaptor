@@ -1,0 +1,690 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:oslc="http://open-services.net/ns/core#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:acc="http://open-services.net/ns/core/acc#"
+    xmlns:process="http://jazz.net/ns/process#" >
+    <rdf:Description rdf:nodeID="A0">
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#tracksRequirement"/>
+        <oslc:name>tracksRequirement</oslc:name>
+        <dcterms:description rdf:parseType="Literal">Tracks the associated Requirement or Requirement ChangeSet resources.</dcterms:description>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+        <oslc:range rdf:resource="http://open-services.net/ns/rm#Requirement"/>
+        <dcterms:title rdf:parseType="Literal">Tracks Requirements</dcterms:title>
+    </rdf:Description>
+    <rdf:Description rdf:about="resourceShapeIssueUrl">
+        <oslc:property rdf:nodeID="A1"/>
+        <oslc:property rdf:nodeID="A2"/>
+        <oslc:property rdf:nodeID="A3"/>
+        <oslc:property rdf:nodeID="A4"/>
+        <oslc:name>ChangeRequest</oslc:name>
+        <oslc:property rdf:nodeID="A5"/>
+        <oslc:property rdf:nodeID="A6"/>
+        <oslc:property rdf:nodeID="A7"/>
+        <oslc:property rdf:nodeID="A8"/>
+        <oslc:property rdf:nodeID="A9"/>
+        <oslc:property rdf:nodeID="A10"/>
+        <oslc:property rdf:nodeID="A11"/>
+        <oslc:property rdf:nodeID="A12"/>
+        <oslc:property rdf:nodeID="A13"/>
+        <oslc:property rdf:nodeID="A14"/>
+        <oslc:property rdf:nodeID="A15"/>
+        <oslc:serviceProvider rdf:resource="ServiceProviderUrl"/>
+        <oslc:property rdf:nodeID="A16"/>
+        <oslc:property rdf:nodeID="A17"/>
+        <oslc:property rdf:nodeID="A18"/>
+        <oslc:property rdf:nodeID="A19"/>
+        <oslc:property rdf:nodeID="A20"/>
+        <oslc:property rdf:nodeID="A21"/>
+        <oslc:property rdf:nodeID="A22"/>
+        <acc:accessContext rdf:resource="acclistUrl"/>
+        <oslc:property rdf:nodeID="A23"/>
+        <oslc:property rdf:nodeID="A24"/>
+        <oslc:property rdf:nodeID="A25"/>
+        <oslc:property rdf:nodeID="A26"/>
+        <oslc:property rdf:nodeID="A27"/>
+        <oslc:property rdf:nodeID="A28"/>
+        <oslc:property rdf:nodeID="A29"/>
+        <oslc:property rdf:nodeID="A30"/>
+        <oslc:property rdf:nodeID="A31"/>
+        <oslc:property rdf:nodeID="A32"/>
+        <oslc:property rdf:nodeID="A33"/>
+        <oslc:property rdf:nodeID="A34"/>
+        <oslc:property rdf:nodeID="A0"/>
+        <oslc:property rdf:nodeID="A35"/>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#ResourceShape"/>
+        <oslc:property rdf:nodeID="A36"/>
+        <oslc:property rdf:nodeID="A37"/>
+        <oslc:property rdf:nodeID="A38"/>
+        <oslc:property rdf:nodeID="A39"/>
+        <oslc:property rdf:nodeID="A40"/>
+        <oslc:property rdf:nodeID="A41"/>
+        <oslc:property rdf:nodeID="A42"/>
+        <oslc:property rdf:nodeID="A43"/>
+        <oslc:property rdf:nodeID="A44"/>
+        <oslc:property rdf:nodeID="A45"/>
+        <oslc:describes rdf:resource="http://open-services.net/ns/cm#ChangeRequest"/>
+        <oslc:property rdf:nodeID="A46"/>
+        <oslc:property rdf:nodeID="A47"/>
+        <process:projectArea rdf:resource="processAreaUrl"/>
+        <oslc:property rdf:nodeID="A48"/>
+        <oslc:property rdf:nodeID="A49"/>
+        <dcterms:title rdf:parseType="Literal">Jira Issue</dcterms:title>
+        <oslc:property rdf:nodeID="A50"/>
+        <oslc:property rdf:nodeID="A51"/>
+        <oslc:property rdf:nodeID="A52"/>
+        <oslc:property rdf:nodeID="A53"/>
+        <oslc:property rdf:nodeID="A54"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A16">
+        <dcterms:description rdf:parseType="Literal">The person(s) who are responsible for the work needed to complete the change request.</dcterms:description>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <oslc:name>contributor</oslc:name>
+        <dcterms:title rdf:parseType="Literal">Contributors</dcterms:title>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc:readOnly>
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+        <oslc:range rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <oslc:propertyDefinition rdf:resource="http://purl.org/dc/terms/contributor"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A34">
+        <oslc:name>relatedTestExecutionRecord</oslc:name>
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <oslc:range rdf:resource="http://open-services.net/ns/qm#TestExecutionRecord"/>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <dcterms:title rdf:parseType="Literal">Related Test Execution Records</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#relatedTestExecutionRecord"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+        <dcterms:description rdf:parseType="Literal">Related to a QM test execution resource.</dcterms:description>
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A48">
+        <dcterms:description rdf:parseType="Literal">The scope of a resource is a URI for the resource's OSLC Service Provider.</dcterms:description>
+        <oslc:name>serviceProvider</oslc:name>
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/core#serviceProvider"/>
+        <oslc:range rdf:resource="http://open-services.net/ns/core#ServiceProvider"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <dcterms:title rdf:parseType="Literal">Service Provider</dcterms:title>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc:readOnly>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A31">
+        <dcterms:title rdf:parseType="Literal">OriginalEstimate</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://atlassian.com/ns/cm#originalEstimate"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <dcterms:description rdf:parseType="Literal">The original time estimate to deal with the issue.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <oslc:name>originalEstimate</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A40">
+        <dcterms:title rdf:parseType="Literal">Verified</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#verified"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <dcterms:description rdf:parseType="Literal">Whether or not the resolution or fix of the Change Request has been verified.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc:readOnly>
+        <oslc:name>verified</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A30">
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <oslc:range rdf:resource="http://open-services.net/ns/qm#TestCase"/>
+        <dcterms:title rdf:parseType="Literal">Tested by Test Cases</dcterms:title>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <oslc:name>testedByTestCase</oslc:name>
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <dcterms:description rdf:parseType="Literal">Test case by which this change request is tested.</dcterms:description>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#testedByTestCase"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A3">
+        <oslc:allowedValue>Done</oslc:allowedValue>
+        <dcterms:title rdf:parseType="Literal">Resolution</dcterms:title>
+        <dcterms:description rdf:parseType="Literal">The Jira resolution.</dcterms:description>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <oslc:propertyDefinition rdf:resource="http://atlassian.com/ns/cm#resolution"/>
+        <oslc:name>resolution</oslc:name>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <oslc:allowedValue>Won't Do</oslc:allowedValue>
+        <oslc:allowedValue>Duplicate</oslc:allowedValue>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <oslc:allowedValue>Cannot Reproduce</oslc:allowedValue>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A41">
+        <dcterms:title rdf:parseType="Literal">Due Date</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://atlassian.com/ns/cm#dueDate"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <dcterms:description rdf:parseType="Literal">Date when the issue should be fixed.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <oslc:name>dueDate</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A4">
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <oslc:name>discussedBy</oslc:name>
+        <dcterms:description rdf:parseType="Literal">A series of notes and comments about this change request.</dcterms:description>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <dcterms:title rdf:parseType="Literal">Discussed By</dcterms:title>
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/core#discussedBy"/>
+        <oslc:range rdf:resource="http://open-services.net/ns/core#Discussion"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc:readOnly>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A44">
+        <dcterms:title rdf:parseType="Literal">Environment</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://atlassian.com/ns/cm#environment"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <dcterms:description rdf:parseType="Literal">The Jira environment in which the issue occurred.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <oslc:name>environment</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A37">
+        <dcterms:title rdf:parseType="Literal">Reviewed</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#reviewed"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <dcterms:description rdf:parseType="Literal">Whether or not the Change Request has been reviewed.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc:readOnly>
+        <oslc:name>reviewed</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A7">
+        <oslc:name>relatedTestCase</oslc:name>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <dcterms:title rdf:parseType="Literal">Related Test Cases</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#relatedTestCase"/>
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+        <dcterms:description rdf:parseType="Literal">Related QM test case resource.</dcterms:description>
+        <oslc:range rdf:resource="http://open-services.net/ns/qm#TestCase"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A23">
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+        <dcterms:description rdf:parseType="Literal">Contributes to the associated plan.</dcterms:description>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+        <oslc:name>trackedWorkItem</oslc:name>
+        <dcterms:title rdf:parseType="Literal">Contributes To</dcterms:title>
+        <oslc:range rdf:resource="http://open-services.net/ns/cm#ChangeRequest"/>
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#trackedWorkItem"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A50">
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <oslc:name>affectedByDefect</oslc:name>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+        <dcterms:title rdf:parseType="Literal">Affected By Defects</dcterms:title>
+        <oslc:range rdf:resource="http://open-services.net/ns/cm#ChangeRequest"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#affectedByDefect"/>
+        <dcterms:description rdf:parseType="Literal">Change request is affected by a reported defect.</dcterms:description>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A51">
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <oslc:name>implementsRequirement</oslc:name>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+        <dcterms:title rdf:parseType="Literal">Implements Requirements</dcterms:title>
+        <oslc:range rdf:resource="http://open-services.net/ns/rm#Requirement"/>
+        <dcterms:description rdf:parseType="Literal">Implements associated Requirement.</dcterms:description>
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#implementsRequirement"/>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A6">
+        <oslc:name>affectsTestResult</oslc:name>
+        <oslc:range rdf:resource="http://open-services.net/ns/qm#TestResult"/>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+        <dcterms:description rdf:parseType="Literal">Associated QM resource that is affected by this Change Request.</dcterms:description>
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#affectsTestResult"/>
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <dcterms:title rdf:parseType="Literal">Affects Test Results</dcterms:title>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A32">
+        <dcterms:title rdf:parseType="Literal">Modified</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://purl.org/dc/terms/modified"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <dcterms:description rdf:parseType="Literal">Timestamp of latest resource modification.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc:readOnly>
+        <oslc:name>modified</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A15">
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <oslc:propertyDefinition rdf:resource="http://atlassian.com/ns/cm#reporter"/>
+        <dcterms:title rdf:parseType="Literal">Reporter</dcterms:title>
+        <oslc:name>reporter</oslc:name>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <dcterms:description rdf:parseType="Literal">The Jira reporter user.</dcterms:description>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <oslc:range rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A38">
+        <dcterms:title rdf:parseType="Literal">Affects Version</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://atlassian.com/ns/cm#affectsVersion"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+        <dcterms:description rdf:parseType="Literal">The Jira version of the product where the issue was found.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <oslc:name>affectsVersion</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A42">
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+        <dcterms:description rdf:parseType="Literal">This relationship is loosely coupled and has no specific meaning.</dcterms:description>
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <oslc:range rdf:resource="http://open-services.net/ns/cm#ChangeRequest"/>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#relatedChangeRequest"/>
+        <oslc:name>relatedChangeRequest</oslc:name>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <dcterms:title rdf:parseType="Literal">Related Change Requests</dcterms:title>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A26">
+        <dcterms:title rdf:parseType="Literal">Identifier</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://purl.org/dc/terms/identifier"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Exactly-one"/>
+        <dcterms:description rdf:parseType="Literal">A unique identifier for a resource. Assigned by the service provider when a resource is created. Not intended for end-user display.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc:readOnly>
+        <oslc:name>identifier</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A28">
+        <dcterms:title rdf:parseType="Literal">Label</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://atlassian.com/ns/cm#label"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+        <dcterms:description rdf:parseType="Literal">The labels associated to the Jira issue.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <oslc:name>label</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A39">
+        <dcterms:description rdf:parseType="Literal">Related CM architecture element.</dcterms:description>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#relatedArchitectureElement"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <oslc:name>relatedArchitectureElement</oslc:name>
+        <oslc:range rdf:resource="http://open-services.net/ns/am#Resource"/>
+        <dcterms:title rdf:parseType="Literal">Related Architecture Elements</dcterms:title>
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A19">
+        <dcterms:title rdf:parseType="Literal">TimeSpent</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://atlassian.com/ns/cm#timeSpent"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <dcterms:description rdf:parseType="Literal">The Jira time spent on a issue.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc:readOnly>
+        <oslc:name>timeSpent</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A52">
+        <dcterms:title rdf:parseType="Literal">Subjects</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://purl.org/dc/terms/subject"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+        <dcterms:description rdf:parseType="Literal">Tag or keyword for a resource. Each occurrence of a dcterms:subject property denotes an additional tag for the resource.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc:readOnly>
+        <oslc:name>subject</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A12">
+        <dcterms:title rdf:parseType="Literal">Close Date</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#closeDate"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <dcterms:description rdf:parseType="Literal">The date at which no further activity or work is intended to be conducted. </dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc:readOnly>
+        <oslc:name>closeDate</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A54">
+        <dcterms:title rdf:parseType="Literal">Title</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://purl.org/dc/terms/title"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Exactly-one"/>
+        <dcterms:description rdf:parseType="Literal">Title (reference: Dublin Core) or often a single line summary of the resource represented as rich text in XHTML content.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#XMLLiteral"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <oslc:name>title</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A17">
+        <oslc:range rdf:resource="http://open-services.net/ns/rm#Requirement"/>
+        <dcterms:title rdf:parseType="Literal">Affects Requirements</dcterms:title>
+        <oslc:name>affectsRequirement</oslc:name>
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <dcterms:description rdf:parseType="Literal">Change request affecting a Requirement.</dcterms:description>
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#affectsRequirement"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A36">
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#relatedTestPlan"/>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+        <dcterms:description rdf:parseType="Literal">Related QM test plan resource.</dcterms:description>
+        <oslc:range rdf:resource="http://open-services.net/ns/qm#TestPlan"/>
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <dcterms:title rdf:parseType="Literal">Related Test Plans</dcterms:title>
+        <oslc:name>relatedTestPlan</oslc:name>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A8">
+        <dcterms:title rdf:parseType="Literal">In Progress</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#inprogress"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <dcterms:description rdf:parseType="Literal">Whether or not the Change Request in a state indicating that active work is occurring. If oslc_cm:inprogress is true, then oslc_cm:fixed and oslc_cm:closed must also be false.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc:readOnly>
+        <oslc:name>inprogress</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A2">
+        <oslc:name>tracksChangeSet</oslc:name>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+        <dcterms:title rdf:parseType="Literal">Tracks Change Sets</dcterms:title>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <oslc:range rdf:resource="http://open-services.net/ns/config#ChangeSet"/>
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#tracksChangeSet"/>
+        <dcterms:description rdf:parseType="Literal">Tracks SCM change set resource.</dcterms:description>
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+        <oslc:range rdf:resource="http://open-services.net/ns/scm#ChangeSet"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A21">
+        <dcterms:title rdf:parseType="Literal">Type</dcterms:title>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <oslc:propertyDefinition rdf:resource="http://purl.org/dc/terms/type"/>
+        <oslc:allowedValue>Story</oslc:allowedValue>
+        <oslc:name>type</oslc:name>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <dcterms:description rdf:parseType="Literal">The Jira Issue Type.</dcterms:description>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc:readOnly>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#One-or-many"/>
+        <oslc:allowedValue>Bug</oslc:allowedValue>
+        <oslc:allowedValue>Task</oslc:allowedValue>
+        <oslc:allowedValue>Epic</oslc:allowedValue>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A18">
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <dcterms:title rdf:parseType="Literal">Tracks Work Items</dcterms:title>
+        <oslc:name>tracksWorkItem</oslc:name>
+        <dcterms:description rdf:parseType="Literal">Tracks the associated plan items.</dcterms:description>
+        <oslc:range rdf:resource="http://open-services.net/ns/cm#ChangeRequest"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#tracksWorkItem"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A14">
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <dcterms:title rdf:parseType="Literal">Project Area</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://jazz.net/ns/process#projectArea"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <dcterms:description rdf:parseType="Literal">The Jira project owning this issue.</dcterms:description>
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc:readOnly>
+        <oslc:name>projectArea</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A47">
+        <oslc:range rdf:resource="http://open-services.net/ns/qm#TestExecutionRecord"/>
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+        <oslc:name>blocksTestExecutionRecord</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <dcterms:title rdf:parseType="Literal">Blocks Test Execution Records</dcterms:title>
+        <dcterms:description rdf:parseType="Literal">Associated QM resource that is blocked by this Change Request.</dcterms:description>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#blocksTestExecutionRecord"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A53">
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <dcterms:title rdf:parseType="Literal">Access Context</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/core/acc#accessContext"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <dcterms:description rdf:parseType="Literal">Grouping of resources with similar security requirements.</dcterms:description>
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc:readOnly>
+        <oslc:name>accessContext</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A49">
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#affectsPlanItem"/>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <oslc:name>affectsPlanItem</oslc:name>
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <dcterms:title rdf:parseType="Literal">Affects Plan Items</dcterms:title>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+        <oslc:range rdf:resource="http://open-services.net/ns/cm#ChangeRequest"/>
+        <dcterms:description rdf:parseType="Literal">Change request affects a plan item. </dcterms:description>
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A5">
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc:readOnly>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <oslc:range rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+        <dcterms:title rdf:parseType="Literal">Creators</dcterms:title>
+        <dcterms:description rdf:parseType="Literal">Creator or creators of resource.</dcterms:description>
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <oslc:name>creator</oslc:name>
+        <oslc:propertyDefinition rdf:resource="http://purl.org/dc/terms/creator"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A29">
+        <oslc:allowedValue>Done</oslc:allowedValue>
+        <oslc:name>status</oslc:name>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#status"/>
+        <oslc:allowedValue>To Do</oslc:allowedValue>
+        <dcterms:description rdf:parseType="Literal">Used to indicate the status of the change request based on values defined by the service provider. Most often a read-only property. Some possible values may include: 'Submitted', 'Done', 'InProgress', etc.</dcterms:description>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <dcterms:title rdf:parseType="Literal">Status</dcterms:title>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <oslc:allowedValue>In Progress</oslc:allowedValue>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A45">
+        <dcterms:title rdf:parseType="Literal">Description</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://purl.org/dc/terms/description"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <dcterms:description rdf:parseType="Literal">Descriptive text (reference: Dublin Core) about resource represented as rich text in XHTML content.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#XMLLiteral"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <oslc:name>description</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A46">
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/core#instanceShape"/>
+        <oslc:range rdf:resource="http://open-services.net/ns/core#ResourceShape"/>
+        <dcterms:title rdf:parseType="Literal">Instance Shape</dcterms:title>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc:readOnly>
+        <oslc:name>instanceShape</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <dcterms:description rdf:parseType="Literal">Resource Shape that provides hints as to resource property value-types and allowed values. </dcterms:description>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A25">
+        <dcterms:title rdf:parseType="Literal">Estimate</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://atlassian.com/ns/cm#estimate"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <dcterms:description rdf:parseType="Literal">The time estimate to deal the issue.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <oslc:name>estimate</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A33">
+        <oslc:allowedValue>High</oslc:allowedValue>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <oslc:allowedValue>Lowest</oslc:allowedValue>
+        <oslc:allowedValue>Low</oslc:allowedValue>
+        <dcterms:description rdf:parseType="Literal">The Jira priority.</dcterms:description>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <oslc:propertyDefinition rdf:resource="http://atlassian.com/ns/cm#priority"/>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <oslc:allowedValue>Medium</oslc:allowedValue>
+        <oslc:allowedValue>Highest</oslc:allowedValue>
+        <dcterms:title rdf:parseType="Literal">Jira Priority</dcterms:title>
+        <oslc:name>priority</oslc:name>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A27">
+        <dcterms:title rdf:parseType="Literal">Id</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/core#shortId"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <dcterms:description rdf:parseType="Literal">A shorter and human-readable form of dcterms:identifier for the resource, such as a number.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc:readOnly>
+        <oslc:name>shortId</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A11">
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <dcterms:title rdf:parseType="Literal">Assignee</dcterms:title>
+        <oslc:range rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <oslc:propertyDefinition rdf:resource="http://atlassian.com/ns/cm#assignee"/>
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <dcterms:description rdf:parseType="Literal">The Jira assignee user.</dcterms:description>
+        <oslc:name>assignee</oslc:name>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A43">
+        <dcterms:title rdf:parseType="Literal">Resolution date</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://purl.org/dc/terms/resolutionDate"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <dcterms:description rdf:parseType="Literal">Date when the issue has been resolved.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc:readOnly>
+        <oslc:name>resolutionDate</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A9">
+        <dcterms:title rdf:parseType="Literal">Fix Version</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://atlassian.com/ns/cm#fixVersion"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+        <dcterms:description rdf:parseType="Literal">The Jira version of the product where the issue is fixed.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <oslc:name>fixVersion</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A22">
+        <dcterms:title rdf:parseType="Literal">Short Title</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/core#shortTitle"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <dcterms:description rdf:parseType="Literal">Short name identifying a resource, often used as an abbreviated identifier for presentation to end-users.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#XMLLiteral"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc:readOnly>
+        <oslc:name>shortTitle</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A24">
+        <dcterms:title rdf:parseType="Literal">Fixed</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#fixed"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <dcterms:description rdf:parseType="Literal">Whether or not the Change Request has been fixed.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc:readOnly>
+        <oslc:name>fixed</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A10">
+        <dcterms:title rdf:parseType="Literal">Closed</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#closed"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <dcterms:description rdf:parseType="Literal">Whether or not the Change Request is completely done, no further fixes or fix verification is needed.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc:readOnly>
+        <oslc:name>closed</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A13">
+        <dcterms:title rdf:parseType="Literal">Created</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://purl.org/dc/terms/created"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <dcterms:description rdf:parseType="Literal">Timestamp of resource creation.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc:readOnly>
+        <oslc:name>created</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A20">
+        <dcterms:title rdf:parseType="Literal">Approved</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#approved"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-one"/>
+        <dcterms:description rdf:parseType="Literal">Whether or not the Change Request has been approved.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc:readOnly>
+        <oslc:name>approved</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A1">
+        <dcterms:title rdf:parseType="Literal">Related Test Scripts</dcterms:title>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <oslc:range rdf:resource="http://open-services.net/ns/qm#TestScript"/>
+        <dcterms:description rdf:parseType="Literal">Related QM test script resource.</dcterms:description>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+        <oslc:name>relatedTestScript</oslc:name>
+        <oslc:representation rdf:resource="http://open-services.net/ns/core#Reference"/>
+        <oslc:propertyDefinition rdf:resource="http://open-services.net/ns/cm#relatedTestScript"/>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+        <oslc:valueType rdf:resource="http://open-services.net/ns/core#Resource"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="A35">
+        <dcterms:title rdf:parseType="Literal">Components</dcterms:title>
+        <oslc:propertyDefinition rdf:resource="http://atlassian.com/ns/cm#components"/>
+        <oslc:occurs rdf:resource="http://open-services.net/ns/core#Zero-or-many"/>
+        <dcterms:description rdf:parseType="Literal">The Jira components.</dcterms:description>
+        <oslc:valueType rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <oslc:readOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc:readOnly>
+        <oslc:name>components</oslc:name>
+        <rdf:type rdf:resource="http://open-services.net/ns/core#Property"/>
+    </rdf:Description>
+</rdf:RDF>

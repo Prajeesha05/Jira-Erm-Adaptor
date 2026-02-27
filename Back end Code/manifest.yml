@@ -1,0 +1,32 @@
+modules:
+  jira:issuePanel:
+    - key: erm-jira-integration-hello-world-issue-panel
+      resource: main
+      resolver:
+        function: resolver
+      render: native
+      title: ERM Jira Integration
+      icon: https://developer.atlassian.com/platform/forge/images/icons/issue-panel-icon.svg
+  function:
+    - key: resolver
+      handler: index.handler
+resources:
+  - key: main
+    path: src/frontend/index.jsx
+app:
+  runtime:
+    name: nodejs22.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/98ecfd22-5be1-427e-a2d3-3dd2c6abe6f8
+permissions:
+  scopes:
+    - storage:app
+    - read:jira-user
+    - read:jira-work
+  external:
+    fetch:
+      backend:
+        - address: https://unpaneled-uncoquettish-chrystal.ngrok-free.dev 
+    images:
+      - address: e604b968.delivery.rocketcdn.me

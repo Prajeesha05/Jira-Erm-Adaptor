@@ -1,0 +1,13 @@
+[ {
+  "source" : "https://devalm:9443/rm/resources/BI_TioU5dP-EfCK9twSJVj1tA",
+  "target" : "https://localhost:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1",
+  "type" : "rm",
+  "oslcConfig" : "https://devalm:9443/gc/configuration/17",
+  "component" : "https://devalm:9443/rm/process/project-areas/_Ilc1oNP-EfCK9twSJVj1tA"
+}, {
+  "source" : "https://devalm:9443/rm/resources/BI_TioU5dP-EfCK9twSJVj1tA",
+  "target" : "https://localhost:8443/oslc/services/jira/serviceProviders/10066/resources/RIE-1",
+  "type" : "rm",
+  "oslcConfig" : "https://devalm:9443/gc/configuration/17",
+  "component" : ""
+} ]

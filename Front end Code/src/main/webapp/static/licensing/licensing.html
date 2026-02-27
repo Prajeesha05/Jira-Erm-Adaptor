@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>License Manager</title>
+
+    <!-- Scripts -->
+    <script src="./licensing.js"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" type="text/css" href="../css/bootstrap-4.0.0-beta.min.css" />
+    <link rel="stylesheet" type="text/css" href="../css/adaptor.css" />
+
+    <style>
+        .users-container {
+            max-height: 450px;
+            /* Fixed height */
+            overflow-y: auto;
+            /* Enable vertical scroll */
+            border: 1px solid #dee2e6;
+            border-radius: 6px;
+            background-color: #ffffff;
+            padding: 10px;
+        }
+
+        .user-input {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 4px 0;
+        }
+    </style>
+</head>
+
+<body class="bg-light">
+
+    <div class="container mt-4 mb-5">
+
+        <!-- Header -->
+        <div class="mb-4 text-center">
+            <h2 class="font-weight-bold">License Manager</h2>
+            <p class="text-muted mb-0">
+                Manage user license allocations
+            </p>
+        </div>
+
+        <!-- License Summary -->
+        <div class="card shadow-sm mb-4">
+            <div class="card-body d-flex justify-content-between align-items-center">
+                <div>
+                    <h5 class="mb-1">Remaining Licenses</h5>
+                    <small class="text-muted">
+                        Available licenses after allocation
+                    </small>
+                </div>
+                <div class="display-4 font-weight-bold text-success">
+                    <span id="license-count"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Users List -->
+        <div class="card shadow-sm">
+            <div class="card-header bg-white">
+                <h5 class="mb-0">User License Mapping</h5>
+            </div>
+
+            <div class="card-body">
+                <div class="row">
+                    <!-- All Users -->
+                    <div class="col-md-6">
+                        <h6 class="font-weight-bold mb-2">All Users</h6>
+                    
+                        <!-- Search Bar -->
+                        <div class="mb-2">
+                            <input
+                                type="text"
+                                id="user-search"
+                                class="form-control"
+                                placeholder="Search users..."
+                                onkeyup="filterAllUsers()" />
+                        </div>
+                    
+                        <div class="users-container">
+                            <div id="all-users"></div>
+                        </div>
+                    </div>
+                    
+
+                    <!-- Selected Users -->
+                    <div class="col-md-6">
+                        <h6 class="font-weight-bold mb-2">Licensed Users</h6>
+                        <div class="users-container bg-light">
+                            <div id="selected-users"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Action Button -->
+        <div class="d-flex justify-content-end mt-4">
+            <button title="Save" class="btn btn-success btn-lg px-4" onclick="saveLicensing()">
+                Save Changes
+            </button>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

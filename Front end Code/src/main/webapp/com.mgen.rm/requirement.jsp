@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<%@page import="com.mgen.oslc.resources.Requirement"%>
+<%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c" %>
+<%@ taglib uri="http://java.sun.com/jsp/jstl/functions" prefix="fn" %>
+
+<%@page import="org.eclipse.lyo.oslc4j.core.model.ServiceProvider"%>
+<%@page import="java.util.List" %>
+
+<%@ page contentType="text/html" language="java" pageEncoding="UTF-8" %>
+
+<%
+  Requirement aRequirement = (Requirement) request.getAttribute("aRequirement");
+%>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+
+  <title><%= aRequirement.toString(true) %></title>
+
+  <link href="<c:url value="/static/css/bootstrap-4.0.0-beta.min.css"/>" rel="stylesheet">
+  <link href="<c:url value="/static/css/adaptor.css"/>" rel="stylesheet">
+
+  <script src="<c:url value="/static/js/jquery-3.2.1.min.js"/>"></script>
+  <script src="<c:url value="/static/js/popper-1.11.0.min.js"/>"></script>
+  <script src="<c:url value="/static/js/bootstrap-4.0.0-beta.min.js"/>"></script>
+  <script src="<c:url value="/static/js/preview.js"/>"></script>
+
+</head>
+
+
+<body>
+
+<nav class="navbar sticky-top navbar-light bg-light">
+  <div class="container">
+  <a class="navbar-brand" href="<c:url value="/services/catalog/singleton"/>">PAACS RM Tool</a>
+  </div>
+</nav>
+
+<!-- Begin page content -->
+<div class="container">
+    <div class="page-header">
+        <h1>Requirement resource</h1>
+        <p class="lead">URI:&nbsp;
+      <a href="<%= aRequirement.getAbout() %>"><%= aRequirement.getAbout() %></a>
+        </p>
+    </div>
+		<div class="alert alert-primary" role="alert">
+			<h4 class="alert-heading">Sample data!</h4>
+			<hr>
+			<p>
+				A sample Requirement resource is presented here. Modify the method
+				<code>getRequirement()</code>
+				in the class
+				<code>RMToolManager</code>
+				, to return the expected Requirement resource.
+			</p>
+		</div>
+        <h2>Properties</h2>
+
+        <div>
+          <dl class="row">
+            <dt  class="col-sm-2 text-right">title</dt>
+            <dd class="col-sm-9"><%= aRequirement.titleToHtml()%></dd>
+          </dl>
+          <dl class="row">
+            <dt  class="col-sm-2 text-right">description</dt>
+            <dd class="col-sm-9"><%= aRequirement.descriptionToHtml()%></dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="text-muted">
+        OSLC Adaptor was generated using <a href="http://eclipse.org/lyo">Eclipse Lyo</a>.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
+<%--End of user code--%>
